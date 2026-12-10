@@ -1,0 +1,1 @@
+# cozy-edit-privacy
